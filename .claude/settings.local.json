@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(git *)",
+      "Bash(winget install *)",
+      "Bash(where.exe gh *)",
+      "Read(//c//**)",
+      "Bash(/c/Program Files/GitHub CLI/gh auth *)"
+    ]
+  }
+}
